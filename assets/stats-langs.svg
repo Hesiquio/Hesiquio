@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 250" width="850" height="250" role="img" aria-label="Estadísticas generales y lenguajes más usados de Hesiquio">
+  <defs>
+    <linearGradient id="sl-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#13141f"/>
+      <stop offset="100%" stop-color="#1a1b26"/>
+    </linearGradient>
+    <linearGradient id="sl-border" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#bb9af7"/>
+      <stop offset="50%" stop-color="#7aa2f7"/>
+      <stop offset="100%" stop-color="#73daca"/>
+    </linearGradient>
+    <clipPath id="lang-bar-clip">
+      <rect x="0" y="0" width="352" height="11" rx="5.5"/>
+    </clipPath>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="1.5" y="1.5" width="847" height="247" rx="16" fill="url(#sl-bg)" stroke="url(#sl-border)" stroke-width="1.5" opacity="0.95"/>
+
+  <!-- ================= LEFT PANEL: GITHUB STATS (x: 24..418) ================= -->
+  <rect x="24" y="20" width="394" height="210" rx="12" fill="#1a1b26" stroke="#292e42" stroke-width="1"/>
+  <text x="42" y="45" class="mono" font-size="11.5" font-weight="700" fill="#bb9af7" letter-spacing="0.9">📊 ESTADÍSTICAS GITHUB</text>
+  <line x1="42" y1="56" x2="400" y2="56" stroke="#292e42" stroke-width="1"/>
+
+  <!-- Metrics List -->
+  <g transform="translate(42, 78)">
+    <text x="0" y="0" class="sans" font-size="12.5" fill="#a9b1d6">⚡ Contribuciones (365d)</text>
+    <text x="236" y="0" text-anchor="end" class="mono" font-size="13.5" font-weight="700" fill="#7dcfff">695</text>
+
+    <text x="0" y="28" class="sans" font-size="12.5" fill="#a9b1d6">🌌 Histórico (desde 2017)</text>
+    <text x="236" y="28" text-anchor="end" class="mono" font-size="13.5" font-weight="700" fill="#bb9af7">940</text>
+
+    <text x="0" y="56" class="sans" font-size="12.5" fill="#a9b1d6">📅 Días activos (365d)</text>
+    <text x="236" y="56" text-anchor="end" class="mono" font-size="13.5" font-weight="700" fill="#9ece6a">92 días</text>
+
+    <text x="0" y="84" class="sans" font-size="12.5" fill="#a9b1d6">🚀 Mejor día (365d)</text>
+    <text x="236" y="84" text-anchor="end" class="mono" font-size="13.5" font-weight="700" fill="#ff9e64">63 (11 may)</text>
+
+    <text x="0" y="112" class="sans" font-size="12.5" fill="#a9b1d6">📦 Repos públicos</text>
+    <text x="236" y="112" text-anchor="end" class="mono" font-size="13.5" font-weight="700" fill="#e0af68">19</text>
+
+    <text x="0" y="140" class="sans" font-size="12.5" fill="#a9b1d6">👥 Seguidores</text>
+    <text x="236" y="140" text-anchor="end" class="mono" font-size="13.5" font-weight="700" fill="#73daca">13</text>
+  </g>
+
+  <!-- Gamified Dev Rank Ring -->
+  <g transform="translate(348, 134)">
+    <circle cx="0" cy="0" r="38" fill="none" stroke="#24283b" stroke-width="7"/>
+    <circle cx="0" cy="0" r="38" fill="none" stroke="#7dcfff" stroke-width="7" stroke-linecap="round"
+      stroke-dasharray="238.76" stroke-dashoffset="42.98" transform="rotate(-90)"/>
+    <text x="0" y="8" text-anchor="middle" class="sans" font-size="28" font-weight="800" fill="#7dcfff">A+</text>
+    <text x="0" y="58" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#c0caf5">RANK ANUAL</text>
+    <text x="0" y="72" text-anchor="middle" class="sans" font-size="9.5" fill="#787c99">Builder Élite</text>
+  </g>
+
+  <!-- ================= RIGHT PANEL: TOP LANGUAGES (x: 434..826) ================= -->
+  <rect x="434" y="20" width="392" height="210" rx="12" fill="#1a1b26" stroke="#292e42" stroke-width="1"/>
+  <text x="454" y="45" class="mono" font-size="11.5" font-weight="700" fill="#73daca" letter-spacing="0.9">💻 LENGUAJES MÁS USADOS</text>
+  <text x="806" y="45" text-anchor="end" class="mono" font-size="10" fill="#565f89">repos públicos</text>
+  <line x1="454" y1="56" x2="806" y2="56" stroke="#292e42" stroke-width="1"/>
+
+  <!-- Stacked Neon Bar -->
+  <g transform="translate(454, 74)" clip-path="url(#lang-bar-clip)">
+    <rect x="0" y="0" width="352" height="11" fill="#24283b"/>
+    <rect x="0" y="0" width="120" height="11" fill="#3178c6"/><rect x="120" y="0" width="80" height="11" fill="#f7df1e"/><rect x="200" y="0" width="56" height="11" fill="#3776ab"/><rect x="256" y="0" width="46" height="11" fill="#e34c26"/><rect x="302" y="0" width="31" height="11" fill="#8892bf"/><rect x="333" y="0" width="19" height="11" fill="#bb9af7"/>
+  </g>
+
+  <!-- Top 6 Languages Grid -->
+  
+      <g transform="translate(454, 112)">
+        <circle cx="5" cy="5" r="4.5" fill="#3178c6"/>
+        <text x="16" y="9" class="sans" font-size="12" font-weight="600" fill="#c0caf5">TypeScript</text>
+        <text x="166" y="9" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#a9b1d6">32.2%</text>
+        <rect x="0" y="16" width="166" height="5" rx="2.5" fill="#24283b"/>
+        <rect x="0" y="16" width="53" height="5" rx="2.5" fill="#3178c6"/>
+      </g>
+      <g transform="translate(640, 112)">
+        <circle cx="5" cy="5" r="4.5" fill="#f7df1e"/>
+        <text x="16" y="9" class="sans" font-size="12" font-weight="600" fill="#c0caf5">JavaScript</text>
+        <text x="166" y="9" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#a9b1d6">21.4%</text>
+        <rect x="0" y="16" width="166" height="5" rx="2.5" fill="#24283b"/>
+        <rect x="0" y="16" width="36" height="5" rx="2.5" fill="#f7df1e"/>
+      </g>
+      <g transform="translate(454, 152)">
+        <circle cx="5" cy="5" r="4.5" fill="#3776ab"/>
+        <text x="16" y="9" class="sans" font-size="12" font-weight="600" fill="#c0caf5">Python</text>
+        <text x="166" y="9" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#a9b1d6">14.9%</text>
+        <rect x="0" y="16" width="166" height="5" rx="2.5" fill="#24283b"/>
+        <rect x="0" y="16" width="25" height="5" rx="2.5" fill="#3776ab"/>
+      </g>
+      <g transform="translate(640, 152)">
+        <circle cx="5" cy="5" r="4.5" fill="#e34c26"/>
+        <text x="16" y="9" class="sans" font-size="12" font-weight="600" fill="#c0caf5">HTML</text>
+        <text x="166" y="9" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#a9b1d6">12.4%</text>
+        <rect x="0" y="16" width="166" height="5" rx="2.5" fill="#24283b"/>
+        <rect x="0" y="16" width="21" height="5" rx="2.5" fill="#e34c26"/>
+      </g>
+      <g transform="translate(454, 192)">
+        <circle cx="5" cy="5" r="4.5" fill="#8892bf"/>
+        <text x="16" y="9" class="sans" font-size="12" font-weight="600" fill="#c0caf5">PHP</text>
+        <text x="166" y="9" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#a9b1d6">8.2%</text>
+        <rect x="0" y="16" width="166" height="5" rx="2.5" fill="#24283b"/>
+        <rect x="0" y="16" width="14" height="5" rx="2.5" fill="#8892bf"/>
+      </g>
+      <g transform="translate(640, 192)">
+        <circle cx="5" cy="5" r="4.5" fill="#bb9af7"/>
+        <text x="16" y="9" class="sans" font-size="12" font-weight="600" fill="#c0caf5">CSS</text>
+        <text x="166" y="9" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#a9b1d6">5.3%</text>
+        <rect x="0" y="16" width="166" height="5" rx="2.5" fill="#24283b"/>
+        <rect x="0" y="16" width="9" height="5" rx="2.5" fill="#bb9af7"/>
+      </g>
+</svg>

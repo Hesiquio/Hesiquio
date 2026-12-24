@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 210" width="850" height="210" role="img" aria-label="Hesiquio Zárate - Desarrollador de Software y Docente Investigador">
+  <defs>
+    <linearGradient id="hdr-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f111a"/>
+      <stop offset="50%" stop-color="#161626"/>
+      <stop offset="100%" stop-color="#1a1b2e"/>
+    </linearGradient>
+    <linearGradient id="hdr-border" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7dcfff"/>
+      <stop offset="50%" stop-color="#bb9af7"/>
+      <stop offset="100%" stop-color="#f7768e"/>
+    </linearGradient>
+    <linearGradient id="hdr-title" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7dcfff"/>
+      <stop offset="48%" stop-color="#bb9af7"/>
+      <stop offset="100%" stop-color="#f7768e"/>
+    </linearGradient>
+    <radialGradient id="glow-left" cx="15%" cy="25%" r="45%">
+      <stop offset="0%" stop-color="#7dcfff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#7dcfff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-right" cx="88%" cy="78%" r="45%">
+      <stop offset="0%" stop-color="#f7768e" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#f7768e" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="cyber-grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M 34 0 L 0 0 0 34" fill="none" stroke="#292e42" stroke-width="0.7" opacity="0.5"/>
+    </pattern>
+    <clipPath id="hdr-clip">
+      <rect x="2" y="2" width="846" height="206" rx="16"/>
+    </clipPath>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(0.85); }
+      }
+      @keyframes blinkCursor {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes floatNode {
+        0%, 100% { transform: translateY(0px); opacity: 0.55; }
+        50% { transform: translateY(-6px); opacity: 0.95; }
+      }
+      .dot-live { animation: pulseDot 2.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .cursor { animation: blinkCursor 1.1s steps(1) infinite; }
+      .node-1 { animation: floatNode 4.2s ease-in-out infinite; }
+      .node-2 { animation: floatNode 5.4s ease-in-out 0.8s infinite; }
+      .node-3 { animation: floatNode 4.8s ease-in-out 1.6s infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#hdr-clip)">
+    <rect x="0" y="0" width="850" height="210" fill="url(#hdr-bg)"/>
+    <rect x="0" y="0" width="850" height="210" fill="url(#cyber-grid)"/>
+    <rect x="0" y="0" width="850" height="210" fill="url(#glow-left)"/>
+    <rect x="0" y="0" width="850" height="210" fill="url(#glow-right)"/>
+
+    <!-- Top glowing bar -->
+    <rect x="0" y="0" width="850" height="3.5" fill="url(#hdr-border)"/>
+
+    <!-- Decorative cyber nodes on the right -->
+    <g opacity="0.75">
+      <line x1="690" y1="54" x2="758" y2="92" stroke="#7aa2f7" stroke-width="1" stroke-dasharray="3 3" opacity="0.45"/>
+      <line x1="758" y1="92" x2="796" y2="52" stroke="#bb9af7" stroke-width="1" stroke-dasharray="3 3" opacity="0.45"/>
+      <line x1="758" y1="92" x2="725" y2="152" stroke="#f7768e" stroke-width="1" stroke-dasharray="3 3" opacity="0.45"/>
+      <line x1="725" y1="152" x2="804" y2="146" stroke="#7dcfff" stroke-width="1" stroke-dasharray="3 3" opacity="0.45"/>
+      <circle class="node-1" cx="690" cy="54" r="4.5" fill="#7dcfff"/>
+      <circle class="node-2" cx="758" cy="92" r="6" fill="#bb9af7"/>
+      <circle class="node-3" cx="796" cy="52" r="3.5" fill="#9ece6a"/>
+      <circle class="node-1" cx="725" cy="152" r="4.5" fill="#f7768e"/>
+      <circle class="node-2" cx="804" cy="146" r="3.5" fill="#ff9e64"/>
+    </g>
+
+    <!-- HUD Corner Brackets -->
+    <path d="M 20 34 L 20 20 L 34 20" fill="none" stroke="#7dcfff" stroke-width="2" opacity="0.7"/>
+    <path d="M 830 34 L 830 20 L 816 20" fill="none" stroke="#f7768e" stroke-width="2" opacity="0.7"/>
+    <path d="M 20 176 L 20 190 L 34 190" fill="none" stroke="#bb9af7" stroke-width="2" opacity="0.7"/>
+    <path d="M 830 176 L 830 190 L 816 190" fill="none" stroke="#7dcfff" stroke-width="2" opacity="0.7"/>
+
+    <!-- Live Status Pill -->
+    <g transform="translate(42, 32)">
+      <rect x="0" y="0" width="274" height="26" rx="13" fill="#1a1b26" stroke="#2f3549" stroke-width="1"/>
+      <circle class="dot-live" cx="16" cy="13" r="4.5" fill="#9ece6a"/>
+      <text x="30" y="17" class="mono" font-size="10.5" font-weight="600" fill="#9ece6a" letter-spacing="0.7">ONLINE · 3 COMMITS HOY · RACHA 4D</text>
+    </g>
+
+    <!-- Main Name -->
+    <text x="42" y="106" class="sans" font-size="40" font-weight="800" fill="url(#hdr-title)" letter-spacing="-0.5">¡Hola! Soy Hesiquio Zárate</text>
+
+    <!-- Role Subtitle -->
+    <text x="42" y="136" class="sans" font-size="15.5" font-weight="600" fill="#c0caf5">
+      Desarrollador de Software <tspan fill="#7dcfff">·</tspan> Docente Investigador <tspan fill="#bb9af7">·</tspan> Impulsor de AI-DLC
+    </text>
+
+    <!-- Terminal Line -->
+    <g transform="translate(42, 156)">
+      <rect x="0" y="0" width="490" height="28" rx="7" fill="#0d0f18" stroke="#292e42" stroke-width="1"/>
+      <text x="12" y="18" class="mono" font-size="12" fill="#7dcfff">❯</text>
+      <text x="27" y="18" class="mono" font-size="12" fill="#a9b1d6">building <tspan fill="#bb9af7">local-first</tspan> &amp; <tspan fill="#9ece6a">gamified EdTech</tspan> @ <tspan fill="#ff9e64">Tec de Escárcega</tspan></text>
+      <rect class="cursor" x="454" y="8" width="7" height="13" rx="1" fill="#f7768e"/>
+    </g>
+  </g>
+
+  <!-- Outer neon frame -->
+  <rect x="1.5" y="1.5" width="847" height="207" rx="16" fill="none" stroke="url(#hdr-border)" stroke-width="1.5" opacity="0.75"/>
+</svg>
