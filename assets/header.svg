@@ -84,7 +84,7 @@
     <g transform="translate(42, 32)">
       <rect x="0" y="0" width="274" height="26" rx="13" fill="#1a1b26" stroke="#2f3549" stroke-width="1"/>
       <circle class="dot-live" cx="16" cy="13" r="4.5" fill="#9ece6a"/>
-      <text x="30" y="17" class="mono" font-size="10.5" font-weight="600" fill="#9ece6a" letter-spacing="0.7">ONLINE · 3 COMMITS HOY · RACHA 4D</text>
+      <text x="30" y="17" class="mono" font-size="10.5" font-weight="600" fill="#9ece6a" letter-spacing="0.7">ONLINE · 4 COMMITS HOY · RACHA 4D</text>
     </g>
 
     <!-- Main Name -->
