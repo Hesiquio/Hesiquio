@@ -28,10 +28,10 @@
   <!-- Metrics List -->
   <g transform="translate(42, 78)">
     <text x="0" y="0" class="sans" font-size="12.5" fill="#a9b1d6">⚡ Contribuciones (365d)</text>
-    <text x="236" y="0" text-anchor="end" class="mono" font-size="13.5" font-weight="700" fill="#7dcfff">701</text>
+    <text x="236" y="0" text-anchor="end" class="mono" font-size="13.5" font-weight="700" fill="#7dcfff">703</text>
 
     <text x="0" y="28" class="sans" font-size="12.5" fill="#a9b1d6">🌌 Histórico (desde 2017)</text>
-    <text x="236" y="28" text-anchor="end" class="mono" font-size="13.5" font-weight="700" fill="#bb9af7">946</text>
+    <text x="236" y="28" text-anchor="end" class="mono" font-size="13.5" font-weight="700" fill="#bb9af7">948</text>
 
     <text x="0" y="56" class="sans" font-size="12.5" fill="#a9b1d6">📅 Días activos (365d)</text>
     <text x="236" y="56" text-anchor="end" class="mono" font-size="13.5" font-weight="700" fill="#9ece6a">93 días</text>
