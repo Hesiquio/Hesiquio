@@ -28,19 +28,19 @@
   <!-- Metrics List -->
   <g transform="translate(42, 78)">
     <text x="0" y="0" class="sans" font-size="12.5" fill="#a9b1d6">⚡ Contribuciones (365d)</text>
-    <text x="236" y="0" text-anchor="end" class="mono" font-size="13.5" font-weight="700" fill="#7dcfff">707</text>
+    <text x="236" y="0" text-anchor="end" class="mono" font-size="13.5" font-weight="700" fill="#7dcfff">715</text>
 
     <text x="0" y="28" class="sans" font-size="12.5" fill="#a9b1d6">🌌 Histórico (desde 2017)</text>
-    <text x="236" y="28" text-anchor="end" class="mono" font-size="13.5" font-weight="700" fill="#bb9af7">954</text>
+    <text x="236" y="28" text-anchor="end" class="mono" font-size="13.5" font-weight="700" fill="#bb9af7">962</text>
 
     <text x="0" y="56" class="sans" font-size="12.5" fill="#a9b1d6">📅 Días activos (365d)</text>
-    <text x="236" y="56" text-anchor="end" class="mono" font-size="13.5" font-weight="700" fill="#9ece6a">93 días</text>
+    <text x="236" y="56" text-anchor="end" class="mono" font-size="13.5" font-weight="700" fill="#9ece6a">94 días</text>
 
     <text x="0" y="84" class="sans" font-size="12.5" fill="#a9b1d6">🚀 Mejor día (365d)</text>
     <text x="236" y="84" text-anchor="end" class="mono" font-size="13.5" font-weight="700" fill="#ff9e64">63 (11 may)</text>
 
     <text x="0" y="112" class="sans" font-size="12.5" fill="#a9b1d6">📦 Repos públicos</text>
-    <text x="236" y="112" text-anchor="end" class="mono" font-size="13.5" font-weight="700" fill="#e0af68">20</text>
+    <text x="236" y="112" text-anchor="end" class="mono" font-size="13.5" font-weight="700" fill="#e0af68">21</text>
 
     <text x="0" y="140" class="sans" font-size="12.5" fill="#a9b1d6">👥 Seguidores</text>
     <text x="236" y="140" text-anchor="end" class="mono" font-size="13.5" font-weight="700" fill="#73daca">13</text>
@@ -65,7 +65,7 @@
   <!-- Stacked Neon Bar -->
   <g transform="translate(454, 74)" clip-path="url(#lang-bar-clip)">
     <rect x="0" y="0" width="352" height="11" fill="#24283b"/>
-    <rect x="0" y="0" width="114" height="11" fill="#3178c6"/><rect x="114" y="0" width="80" height="11" fill="#f7df1e"/><rect x="194" y="0" width="52" height="11" fill="#3776ab"/><rect x="246" y="0" width="43" height="11" fill="#e34c26"/><rect x="289" y="0" width="35" height="11" fill="#A97BFF"/><rect x="324" y="0" width="28" height="11" fill="#8892bf"/>
+    <rect x="0" y="0" width="95" height="11" fill="#3178c6"/><rect x="95" y="0" width="87" height="11" fill="#A97BFF"/><rect x="182" y="0" width="67" height="11" fill="#f7df1e"/><rect x="249" y="0" width="43" height="11" fill="#3776ab"/><rect x="292" y="0" width="36" height="11" fill="#e34c26"/><rect x="328" y="0" width="24" height="11" fill="#8892bf"/>
   </g>
 
   <!-- Top 6 Languages Grid -->
@@ -73,43 +73,43 @@
       <g transform="translate(454, 112)">
         <circle cx="5" cy="5" r="4.5" fill="#3178c6"/>
         <text x="16" y="9" class="sans" font-size="12" font-weight="600" fill="#c0caf5">TypeScript</text>
-        <text x="166" y="9" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#a9b1d6">29.2%</text>
+        <text x="166" y="9" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#a9b1d6">24.8%</text>
         <rect x="0" y="16" width="166" height="5" rx="2.5" fill="#24283b"/>
-        <rect x="0" y="16" width="48" height="5" rx="2.5" fill="#3178c6"/>
+        <rect x="0" y="16" width="41" height="5" rx="2.5" fill="#3178c6"/>
       </g>
       <g transform="translate(640, 112)">
-        <circle cx="5" cy="5" r="4.5" fill="#f7df1e"/>
-        <text x="16" y="9" class="sans" font-size="12" font-weight="600" fill="#c0caf5">JavaScript</text>
-        <text x="166" y="9" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#a9b1d6">20.5%</text>
-        <rect x="0" y="16" width="166" height="5" rx="2.5" fill="#24283b"/>
-        <rect x="0" y="16" width="34" height="5" rx="2.5" fill="#f7df1e"/>
-      </g>
-      <g transform="translate(454, 152)">
-        <circle cx="5" cy="5" r="4.5" fill="#3776ab"/>
-        <text x="16" y="9" class="sans" font-size="12" font-weight="600" fill="#c0caf5">Python</text>
-        <text x="166" y="9" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#a9b1d6">13.3%</text>
-        <rect x="0" y="16" width="166" height="5" rx="2.5" fill="#24283b"/>
-        <rect x="0" y="16" width="22" height="5" rx="2.5" fill="#3776ab"/>
-      </g>
-      <g transform="translate(640, 152)">
-        <circle cx="5" cy="5" r="4.5" fill="#e34c26"/>
-        <text x="16" y="9" class="sans" font-size="12" font-weight="600" fill="#c0caf5">HTML</text>
-        <text x="166" y="9" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#a9b1d6">11%</text>
-        <rect x="0" y="16" width="166" height="5" rx="2.5" fill="#24283b"/>
-        <rect x="0" y="16" width="18" height="5" rx="2.5" fill="#e34c26"/>
-      </g>
-      <g transform="translate(454, 192)">
         <circle cx="5" cy="5" r="4.5" fill="#A97BFF"/>
         <text x="16" y="9" class="sans" font-size="12" font-weight="600" fill="#c0caf5">Kotlin</text>
-        <text x="166" y="9" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#a9b1d6">9%</text>
+        <text x="166" y="9" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#a9b1d6">22.8%</text>
         <rect x="0" y="16" width="166" height="5" rx="2.5" fill="#24283b"/>
-        <rect x="0" y="16" width="15" height="5" rx="2.5" fill="#A97BFF"/>
+        <rect x="0" y="16" width="38" height="5" rx="2.5" fill="#A97BFF"/>
+      </g>
+      <g transform="translate(454, 152)">
+        <circle cx="5" cy="5" r="4.5" fill="#f7df1e"/>
+        <text x="16" y="9" class="sans" font-size="12" font-weight="600" fill="#c0caf5">JavaScript</text>
+        <text x="166" y="9" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#a9b1d6">17.4%</text>
+        <rect x="0" y="16" width="166" height="5" rx="2.5" fill="#24283b"/>
+        <rect x="0" y="16" width="29" height="5" rx="2.5" fill="#f7df1e"/>
+      </g>
+      <g transform="translate(640, 152)">
+        <circle cx="5" cy="5" r="4.5" fill="#3776ab"/>
+        <text x="16" y="9" class="sans" font-size="12" font-weight="600" fill="#c0caf5">Python</text>
+        <text x="166" y="9" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#a9b1d6">11.3%</text>
+        <rect x="0" y="16" width="166" height="5" rx="2.5" fill="#24283b"/>
+        <rect x="0" y="16" width="19" height="5" rx="2.5" fill="#3776ab"/>
+      </g>
+      <g transform="translate(454, 192)">
+        <circle cx="5" cy="5" r="4.5" fill="#e34c26"/>
+        <text x="16" y="9" class="sans" font-size="12" font-weight="600" fill="#c0caf5">HTML</text>
+        <text x="166" y="9" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#a9b1d6">9.4%</text>
+        <rect x="0" y="16" width="166" height="5" rx="2.5" fill="#24283b"/>
+        <rect x="0" y="16" width="16" height="5" rx="2.5" fill="#e34c26"/>
       </g>
       <g transform="translate(640, 192)">
         <circle cx="5" cy="5" r="4.5" fill="#8892bf"/>
         <text x="16" y="9" class="sans" font-size="12" font-weight="600" fill="#c0caf5">PHP</text>
-        <text x="166" y="9" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#a9b1d6">7.3%</text>
+        <text x="166" y="9" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#a9b1d6">6.2%</text>
         <rect x="0" y="16" width="166" height="5" rx="2.5" fill="#24283b"/>
-        <rect x="0" y="16" width="12" height="5" rx="2.5" fill="#8892bf"/>
+        <rect x="0" y="16" width="10" height="5" rx="2.5" fill="#8892bf"/>
       </g>
 </svg>
