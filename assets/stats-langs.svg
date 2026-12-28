@@ -65,7 +65,7 @@
   <!-- Stacked Neon Bar -->
   <g transform="translate(454, 74)" clip-path="url(#lang-bar-clip)">
     <rect x="0" y="0" width="352" height="11" fill="#24283b"/>
-    <rect x="0" y="0" width="96" height="11" fill="#A97BFF"/><rect x="96" y="0" width="92" height="11" fill="#3178c6"/><rect x="188" y="0" width="64" height="11" fill="#f7df1e"/><rect x="252" y="0" width="42" height="11" fill="#3776ab"/><rect x="294" y="0" width="35" height="11" fill="#e34c26"/><rect x="329" y="0" width="23" height="11" fill="#8892bf"/>
+    <rect x="0" y="0" width="97" height="11" fill="#A97BFF"/><rect x="97" y="0" width="91" height="11" fill="#3178c6"/><rect x="188" y="0" width="64" height="11" fill="#f7df1e"/><rect x="252" y="0" width="42" height="11" fill="#3776ab"/><rect x="294" y="0" width="34" height="11" fill="#e34c26"/><rect x="328" y="0" width="24" height="11" fill="#8892bf"/>
   </g>
 
   <!-- Top 6 Languages Grid -->
@@ -73,14 +73,14 @@
       <g transform="translate(454, 112)">
         <circle cx="5" cy="5" r="4.5" fill="#A97BFF"/>
         <text x="16" y="9" class="sans" font-size="12" font-weight="600" fill="#c0caf5">Kotlin</text>
-        <text x="166" y="9" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#a9b1d6">25.2%</text>
+        <text x="166" y="9" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#a9b1d6">25.5%</text>
         <rect x="0" y="16" width="166" height="5" rx="2.5" fill="#24283b"/>
         <rect x="0" y="16" width="42" height="5" rx="2.5" fill="#A97BFF"/>
       </g>
       <g transform="translate(640, 112)">
         <circle cx="5" cy="5" r="4.5" fill="#3178c6"/>
         <text x="16" y="9" class="sans" font-size="12" font-weight="600" fill="#c0caf5">TypeScript</text>
-        <text x="166" y="9" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#a9b1d6">24%</text>
+        <text x="166" y="9" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#a9b1d6">23.9%</text>
         <rect x="0" y="16" width="166" height="5" rx="2.5" fill="#24283b"/>
         <rect x="0" y="16" width="40" height="5" rx="2.5" fill="#3178c6"/>
       </g>
@@ -101,7 +101,7 @@
       <g transform="translate(454, 192)">
         <circle cx="5" cy="5" r="4.5" fill="#e34c26"/>
         <text x="16" y="9" class="sans" font-size="12" font-weight="600" fill="#c0caf5">HTML</text>
-        <text x="166" y="9" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#a9b1d6">9.1%</text>
+        <text x="166" y="9" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#a9b1d6">9%</text>
         <rect x="0" y="16" width="166" height="5" rx="2.5" fill="#24283b"/>
         <rect x="0" y="16" width="15" height="5" rx="2.5" fill="#e34c26"/>
       </g>
