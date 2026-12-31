@@ -4,10 +4,10 @@
 
 <!-- STATS:START -->
 <p align="center">
-  <img src="https://img.shields.io/badge/🎯_Commits_Hoy-0%20hoy-7dcfff?style=for-the-badge&labelColor=1a1b26" alt="Commits Hoy" />
-  <img src="https://img.shields.io/badge/🔥_Racha_Actual-0%20d%C3%ADas-ff9e64?style=for-the-badge&labelColor=1a1b26" alt="Racha Actual" />
+  <img src="https://img.shields.io/badge/🎯_Commits_Hoy-2%20hoy-7dcfff?style=for-the-badge&labelColor=1a1b26" alt="Commits Hoy" />
+  <img src="https://img.shields.io/badge/🔥_Racha_Actual-1%20d%C3%ADas-ff9e64?style=for-the-badge&labelColor=1a1b26" alt="Racha Actual" />
   <img src="https://img.shields.io/badge/🏆_Récord-8%20d%C3%ADas-bb9af7?style=for-the-badge&labelColor=1a1b26" alt="Récord de Racha" />
-  <img src="https://img.shields.io/badge/⚡_Último_Año-722%20este%20a%C3%B1o-9ece6a?style=for-the-badge&labelColor=1a1b26" alt="Contribuciones del Año" />
+  <img src="https://img.shields.io/badge/⚡_Último_Año-724%20este%20a%C3%B1o-9ece6a?style=for-the-badge&labelColor=1a1b26" alt="Contribuciones del Año" />
 </p>
 <!-- STATS:END -->
 
