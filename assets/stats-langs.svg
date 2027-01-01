@@ -28,13 +28,13 @@
   <!-- Metrics List -->
   <g transform="translate(42, 78)">
     <text x="0" y="0" class="sans" font-size="12.5" fill="#a9b1d6">⚡ Contribuciones (365d)</text>
-    <text x="236" y="0" text-anchor="end" class="mono" font-size="13.5" font-weight="700" fill="#7dcfff">724</text>
+    <text x="236" y="0" text-anchor="end" class="mono" font-size="13.5" font-weight="700" fill="#7dcfff">726</text>
 
     <text x="0" y="28" class="sans" font-size="12.5" fill="#a9b1d6">🌌 Histórico (desde 2017)</text>
-    <text x="236" y="28" text-anchor="end" class="mono" font-size="13.5" font-weight="700" fill="#bb9af7">971</text>
+    <text x="236" y="28" text-anchor="end" class="mono" font-size="13.5" font-weight="700" fill="#bb9af7">973</text>
 
     <text x="0" y="56" class="sans" font-size="12.5" fill="#a9b1d6">📅 Días activos (365d)</text>
-    <text x="236" y="56" text-anchor="end" class="mono" font-size="13.5" font-weight="700" fill="#9ece6a">96 días</text>
+    <text x="236" y="56" text-anchor="end" class="mono" font-size="13.5" font-weight="700" fill="#9ece6a">97 días</text>
 
     <text x="0" y="84" class="sans" font-size="12.5" fill="#a9b1d6">🚀 Mejor día (365d)</text>
     <text x="236" y="84" text-anchor="end" class="mono" font-size="13.5" font-weight="700" fill="#ff9e64">63 (11 may)</text>
@@ -65,7 +65,7 @@
   <!-- Stacked Neon Bar -->
   <g transform="translate(454, 74)" clip-path="url(#lang-bar-clip)">
     <rect x="0" y="0" width="352" height="11" fill="#24283b"/>
-    <rect x="0" y="0" width="97" height="11" fill="#A97BFF"/><rect x="97" y="0" width="91" height="11" fill="#3178c6"/><rect x="188" y="0" width="64" height="11" fill="#f7df1e"/><rect x="252" y="0" width="42" height="11" fill="#3776ab"/><rect x="294" y="0" width="34" height="11" fill="#e34c26"/><rect x="328" y="0" width="24" height="11" fill="#8892bf"/>
+    <rect x="0" y="0" width="98" height="11" fill="#A97BFF"/><rect x="98" y="0" width="91" height="11" fill="#3178c6"/><rect x="189" y="0" width="64" height="11" fill="#f7df1e"/><rect x="253" y="0" width="42" height="11" fill="#3776ab"/><rect x="295" y="0" width="34" height="11" fill="#e34c26"/><rect x="329" y="0" width="23" height="11" fill="#8892bf"/>
   </g>
 
   <!-- Top 6 Languages Grid -->
@@ -73,7 +73,7 @@
       <g transform="translate(454, 112)">
         <circle cx="5" cy="5" r="4.5" fill="#A97BFF"/>
         <text x="16" y="9" class="sans" font-size="12" font-weight="600" fill="#c0caf5">Kotlin</text>
-        <text x="166" y="9" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#a9b1d6">25.5%</text>
+        <text x="166" y="9" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#a9b1d6">25.6%</text>
         <rect x="0" y="16" width="166" height="5" rx="2.5" fill="#24283b"/>
         <rect x="0" y="16" width="42" height="5" rx="2.5" fill="#A97BFF"/>
       </g>
@@ -87,7 +87,7 @@
       <g transform="translate(454, 152)">
         <circle cx="5" cy="5" r="4.5" fill="#f7df1e"/>
         <text x="16" y="9" class="sans" font-size="12" font-weight="600" fill="#c0caf5">JavaScript</text>
-        <text x="166" y="9" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#a9b1d6">16.8%</text>
+        <text x="166" y="9" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#a9b1d6">16.7%</text>
         <rect x="0" y="16" width="166" height="5" rx="2.5" fill="#24283b"/>
         <rect x="0" y="16" width="28" height="5" rx="2.5" fill="#f7df1e"/>
       </g>
